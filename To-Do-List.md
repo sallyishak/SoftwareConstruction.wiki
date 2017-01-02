@@ -1,0 +1,19 @@
+!! used in the previous repository !!
+To Do List due to Thursday 22/12/2016
+Remal is assigned to study the use case of the project and use one appropriate tool to create it. 
+Sally is assigned to study the classes and create the ump diagram
+Zeina is assigned to study different test cases and write them.
+
+
+Remal add this package MultiP;
+public class ReadSeqFileTest { Public void oneEmptyFile() throws IOException { InputStream sequence = new ByteArrayInputStream(new byte[]{0,0,0,0});
+    Assert.assertArrayEquals("ZeroFile",
+            ReadSeqFile.readOneFile(sequence), new byte[0]);
+
+    Assert.assertEquals("didn't read all four bytes",
+            sequence.read(), -1);
+
+    Assert.assertNull( "NoSeq",
+            ReadSeqFile.readOneFile(sequence) );
+}
+}
