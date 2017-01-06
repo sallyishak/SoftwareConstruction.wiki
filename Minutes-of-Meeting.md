@@ -98,3 +98,13 @@ from: 9:30 pm -12:30 am
 We did the test cases and the final touch on them , we correct a lot of errors and we agreed to use eclipse for debugging .. we start this process and assign task for each member . we did some modification on the test cases for each and we share and describe the test cases for the group . 
 
 agreed to ask Dr about github and bugzilla in the class , agree on meeting in the next day to submit our code .
+
+
+# Date :1-2-2017
+attended by : Remal , Sally , Zeina, 
+Meeting type: Skype meeting 
+from: 7:00 pm -11:30 pm
+
+
+We meet to finish task 2 , and submit the document , sally created the google drive document and added our test cases and debug screenshots, we did debug tracking for two bugs and still working on the rest . We agreed to met on Fri and Sat to discuss the progress in code
+
