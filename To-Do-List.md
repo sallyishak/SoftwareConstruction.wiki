@@ -17,3 +17,9 @@ public class ReadSeqFileTest { Public void oneEmptyFile() throws IOException { I
             ReadSeqFile.readOneFile(sequence) );
 }
 }
+
+
+
+Change our classes depends on the new update . and read the related papers. 
+We have to submit on 21-Jan . 
+
