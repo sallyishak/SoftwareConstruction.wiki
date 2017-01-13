@@ -22,4 +22,5 @@ public class ReadSeqFileTest { Public void oneEmptyFile() throws IOException { I
 
 Change our classes depends on the new update . and read the related papers. 
 We have to submit on 21-Jan . 
-
+----------------------------------------------------------------------------------------
+Agreed on meeting on Saturday to finalize our project proposal and to manage how we will finish the change required 
