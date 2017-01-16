@@ -24,3 +24,12 @@ Change our classes depends on the new update . and read the related papers.
 We have to submit on 21-Jan . 
 ----------------------------------------------------------------------------------------
 Agreed on meeting on Saturday to finalize our project proposal and to manage how we will finish the change required 
+
+
+
+---------------------------------
+
+Postpone the meeting until  Today's 16-1 after the class , to manage the tasks between each other in the final report and share the final classes with each other . 
+
+
+-----------------------------------------
