@@ -100,7 +100,8 @@ We did the test cases and the final touch on them , we correct a lot of errors a
 agreed to ask Dr about github and bugzilla in the class , agree on meeting in the next day to submit our code .
 
 
-# Date :1-2-2017
+10
+# Date :2-1-2017
 attended by : Remal , Sally , Zeina, 
 Meeting type: Skype meeting 
 from: 7:00 pm -11:30 pm
@@ -108,3 +109,20 @@ from: 7:00 pm -11:30 pm
 
 We meet to finish task 2 , and submit the document , sally created the google drive document and added our test cases and debug screenshots, we did debug tracking for two bugs and still working on the rest . We agreed to met on Fri and Sat to discuss the progress in code
 
+11
+# Date:9/1/2017
+attended by : Remal , Sally , Zeina, 
+Meeting type: Face to Face meeting 
+from: 4:00 pm -5:30 pm 
+
+we put the plan to deal with the new change and to complete the code classes , and start the final document process . 
+We discuss some bugs on the codes and try to fix it together. 
+Notify the team that we have to submit on 28-1 and manage our tasks before this time. 
+
+12
+# Date:22/1/2017
+attended by : Remal , Sally , Zeina, 
+Meeting type: Skype meeting 
+from: 9:00 pm -11:30 pm 
+
+using Screen sharing to finalize our project code and test cases together. By share the idea and discuss paper from our Dr 
