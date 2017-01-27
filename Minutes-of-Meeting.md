@@ -126,3 +126,14 @@ Meeting type: Skype meeting
 from: 9:00 pm -11:30 pm 
 
 using Screen sharing to finalize our project code and test cases together. By share the idea and discuss paper from our Dr 
+
+
+13
+# Date:26/1/2017
+attended by : Remal , Sally , Zeina, 
+Meeting type: Skype meeting 
+from: 7:00 pm -11:30 pm 
+
+Create the Google drive to add the Final report components, re assign the tasks to get final feedback to be ready for submission by Saturday 28-1 morning 
+
+
